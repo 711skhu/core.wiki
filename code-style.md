@@ -8,6 +8,7 @@ import statements
 - blank line
 - import static all other imports
 
+새탭에서 이미지 확인!
 ![imports](https://github.com/711skhu/document/blob/master/images/intellij_imports.png)
 
 force braces
@@ -16,4 +17,5 @@ force braces
 - while() statement
 - do ... while() statement
 
+새탭에서 이미지 확인!
 ![괄호](https://github.com/711skhu/document/blob/master/images/intellij_force_brace.png)
