@@ -1,3 +1,8 @@
+indent
+- tab
+
+![들여쓰기](https://github.com/711skhu/document/blob/master/images/intellij_indent.png)
+
 import statements
 - import java.*
 - import javax.*
